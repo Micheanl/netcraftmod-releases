@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="54" viewBox="0 0 172 54" role="img" aria-label="问题反馈">
+  <title>问题反馈</title>
+  <rect width="172" height="54" rx="6" fill="#cd4a3a"/>
+  <rect x="1.5" y="1.5" width="169" height="51" rx="5" fill="#fbedd5"/>
+  <rect x="5" y="5" width="162" height="44" rx="3" fill="#cd4a3a"/>
+  <rect x="6" y="5" width="160" height="39" rx="3" fill="#f15b48"/>
+  <path d="M9 6h154" stroke="#fff" stroke-opacity=".23" stroke-width="2"/>
+  <g transform="translate(23 8)">
+    <path fill="#9e3123" d="M2 3h28v22H17l-9 7v-7H2z"/>
+    <path fill="#ffe8db" d="M3 4h26v19H16l-6 5v-5H3z"/>
+    <path fill="#fff" d="M3 4h26v16H3z"/>
+    <path fill="#bc3828" d="M8 11h4v4H8zm6 0h4v4h-4zm6 0h4v4h-4z"/>
+  </g>
+  <text x="105" y="31" font-family="system-ui, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="900" font-size="18" text-anchor="middle" fill="#fff" stroke="#a32a20" stroke-width="3.4" stroke-linejoin="round" paint-order="stroke fill">问题反馈</text>
+</svg>

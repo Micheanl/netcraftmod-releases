@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="54" viewBox="0 0 172 54" role="img" aria-label="游戏协议">
+  <title>游戏协议</title>
+  <rect width="172" height="54" rx="6" fill="#caa15b"/>
+  <rect x="1.5" y="1.5" width="169" height="51" rx="5" fill="#fbedd5"/>
+  <rect x="5" y="5" width="162" height="44" rx="3" fill="#e49649"/>
+  <rect x="6" y="5" width="160" height="39" rx="3" fill="#ffaf61"/>
+  <path d="M9 6h154" stroke="#fff" stroke-opacity=".23" stroke-width="2"/>
+  <g transform="translate(23 8)">
+    <path stroke="#512919" stroke-width="2" fill="#e9a441" d="M5 3h23v23q0 4-5 4H6z"/>
+    <path fill="#fff3cc" d="M7 3h18q-2 1-2 5v18H7z"/>
+    <path fill="#ffda83" stroke="#6f3d21" stroke-width="1.5" d="M3 24h18q0 5 4 6H7q-4 0-4-6Z"/>
+    <path fill="#995b29" d="M10 7h10v2H10zm0 5h10v2H10zm0 5h6v2h-6z"/>
+    <path fill="#ec4845" d="M19 21h6v9l-3-2-3 2z"/>
+    <circle cx="22" cy="21" r="4" fill="#ee5547" stroke="#b12c22" stroke-width="1.5"/>
+    <circle cx="22" cy="21" r="1.7" fill="#ffde88"/>
+  </g>
+  <text x="105" y="31" font-family="system-ui, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="900" font-size="18" text-anchor="middle" fill="#fff" stroke="#a65d17" stroke-width="3.4" stroke-linejoin="round" paint-order="stroke fill">游戏协议</text>
+</svg>
